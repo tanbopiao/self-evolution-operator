@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "self-evolution-operator"
+version = "0.1.0"
+description = "自进化驱动算子包：六段闭环自治进化 · 24 枚治理算子 · 三公理熔断（治理层定义，纯标准库）"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "元极恒一 · 火斗云智AIOS" }]
+keywords = ["self-evolution", "governance", "autonomous-agents", "ai-safety", "operators"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Software Development :: Libraries",
+    "Topic :: Software Development :: Quality Assurance",
+]
+
+[project.urls]
+Homepage = "https://huodouai.com/whitepaper/self-evolution-operator-whitepaper.html"
+Repository = "https://github.com/tanbopiao/self-evolution-operator"
+
+[project.scripts]
+self-evolution-operator = "self_evolution_operator:main"
+
+[tool.setuptools]
+packages = ["self_evolution_operator"]
